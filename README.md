@@ -196,18 +196,20 @@ and your API key unlocks **everything your account unlocks** — paid episodes i
 
 ---
 
-## 📱 Supported Platforms (34)
+## 📱 Supported Platforms (37)
 
 | | | | |
 |---|---|---|---|
-| CubeTV | DotDrama | DramaBite | **DramaBox** |
-| **DramaWave** ⭐ | FlareFlow | FlexTV | FlickReels |
-| FreeReels | **GoodShort** ⭐ | HappyShort | iDrama |
-| KalosTV | Melolo | MicroDrama | MoboReels |
-| NetShort | PineDrama | Reelala | ReelBuzz |
+| AnyReel 🆕 | BlinkDrama 🆕 | CubeTV | DotDrama |
+| DramaBite | **DramaBox** | **DramaWave** ⭐ | FlareFlow |
+| FlexTV | FlickReels | FreeReels | **GoodShort** ⭐ |
+| HappyShort | iDrama | KalosTV | Melolo |
+| MicroDrama | MoboReels | NetShort | PineDrama |
+| Playlet 🆕 | RaptDrama | Reelala | ReelBuzz |
 | ReelLife | ReelShort | Serial+ | ShortMax |
 | ShortsWave | StardustTV | StarShort | StoryReel |
-| Velolo | VibeShort | **WeTV** 🆕 | ZebraShort |
+| Velolo | VibeShort | Vigloo | **WeTV** 🆕 |
+| ZebraShort | | | |
 
 ⭐ = also available on **API v3**, hosted on your own VIP account (paid included with VIP).
 
