@@ -206,10 +206,10 @@ and your API key unlocks **everything your account unlocks** — paid episodes i
 | HappyShort | iDrama | KalosTV | Melolo |
 | LumiDrama 🆕 | MicroDrama | MiniShort 🆕 | MoboReels |
 | NetShort | PineDrama | Playlet 🆕 | RaptDrama |
-| Reelala | ReelBuzz | ReelLife | ReelShort 🆕 |
-| Serial+ | ShortMax | ShortsWave | StardustTV |
-| StarShort | StoryReel | Velolo | VibeShort |
-| Vigloo | **WeTV** 🆕 | ZebraShort | |
+| Reelala | ReelBuzz | ReelLife | ReelShort |
+| ReelyGo 🆕 | Serial+ | ShortMax | ShortsWave |
+| StardustTV | StarShort | StoryReel | Velolo |
+| VibeShort | Vigloo | **WeTV** 🆕 | ZebraShort |
 
 ⭐ = also available on **API v3**, hosted on your own VIP account (paid included with VIP).
 
