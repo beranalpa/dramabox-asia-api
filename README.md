@@ -1,13 +1,13 @@
 <div align="center">
 
-![Hoshiyomi API — short drama streaming REST API for DramaBox, DramaWave, WeTV & 37 platforms](banner.svg)
+![Hoshiyomi API — short drama streaming REST API for DramaBox, DramaWave, WeTV & 40 platforms](banner.svg)
 
 # 🎬 Hoshiyomi API
 
-### Short Drama Streaming REST API — 37 Platforms, One API Key
+### Short Drama Streaming REST API — 40 Platforms, One API Key
 
 **Watch, search and download short dramas** from DramaBox, DramaWave, WeTV, BlinkDrama,
-AnyReel, ReelShort, GoodShort and 30 more platforms — HLS 1080p playback & download,
+AnyReel, ReelShort, GoodShort, MiniShort and 33 more platforms — HLS 1080p playback & download,
 interactive Try-It docs, and a VIP hosting tier (API v3).
 
 [![API v2 Docs](https://img.shields.io/badge/⭐_API_v2_Docs-apiv2.hoshiyomi.my.id-blue?style=for-the-badge)](https://apiv2.hoshiyomi.my.id/docs)
@@ -27,7 +27,7 @@ Hoshiyomi API comes in **three tiers** — pick the one that fits your plan:
 | API | Base URL | Platforms | Tier | Status |
 |-----|----------|-----------|------|--------|
 | 🇲 **API v1 (Starter)** | `https://api.hoshiyomi.my.id` | 20+ | Starter / Growth | Starter tier — limited stability |
-| ⭐ **API v2 (MAIN)** | `https://apiv2.hoshiyomi.my.id` | **37** | Pro & higher | **Most stable — actively updated. Recommended.** |
+| ⭐ **API v2 (MAIN)** | `https://apiv2.hoshiyomi.my.id` | **40** | Pro & higher | **Most stable — actively updated. Recommended.** |
 | 👑 **API v3 (Hosting)** | `https://apiv3.hoshiyomi.my.id` | 2 (DramaWave, GoodShort) | Linked keys | **Premium — runs on *your own* VIP account: everything your account unlocks, the API unlocks** |
 
 > ⭐ **Recommendation:** Pro and above should build on **API v2** — it is the main,
@@ -43,7 +43,7 @@ the same endpoints power our own [demo web](https://www.hoshiyomi.my.id/).
 
 ### Why Hoshiyomi API?
 
-- **One API, 37 Platforms** — no need to integrate multiple platforms separately
+- **One API, 40 Platforms** — no need to integrate multiple platforms separately
 - **HLS 1080p** — high-resolution streams with token-protected relay
 - **Hosted on your VIP account (API v3)** — what your account unlocks, the API unlocks; paid episodes included for VIP
 - **Multi-language catalogs** — Indonesian, English, Chinese, Spanish, and more (per platform)
@@ -196,7 +196,7 @@ and your API key unlocks **everything your account unlocks** — paid episodes i
 
 ---
 
-## 📱 Supported Platforms (37)
+## 📱 Supported Platforms (40)
 
 | | | | |
 |---|---|---|---|
@@ -204,12 +204,12 @@ and your API key unlocks **everything your account unlocks** — paid episodes i
 | DramaBite | **DramaBox** | **DramaWave** ⭐ | FlareFlow |
 | FlexTV | FlickReels | FreeReels | **GoodShort** ⭐ |
 | HappyShort | iDrama | KalosTV | Melolo |
-| MicroDrama | MoboReels | NetShort | PineDrama |
-| Playlet 🆕 | RaptDrama | Reelala | ReelBuzz |
-| ReelLife | ReelShort | Serial+ | ShortMax |
-| ShortsWave | StardustTV | StarShort | StoryReel |
-| Velolo | VibeShort | Vigloo | **WeTV** 🆕 |
-| ZebraShort | | | |
+| LumiDrama 🆕 | MicroDrama | MiniShort 🆕 | MoboReels |
+| NetShort | PineDrama | Playlet 🆕 | RaptDrama |
+| Reelala | ReelBuzz | ReelLife | ReelShort 🆕 |
+| Serial+ | ShortMax | ShortsWave | StardustTV |
+| StarShort | StoryReel | Velolo | VibeShort |
+| Vigloo | **WeTV** 🆕 | ZebraShort | |
 
 ⭐ = also available on **API v3**, hosted on your own VIP account (paid included with VIP).
 
@@ -222,7 +222,7 @@ Per-platform docs with Try-It: [apiv2.hoshiyomi.my.id/docs](https://apiv2.hoshiy
 
 **[https://www.hoshiyomi.my.id](https://www.hoshiyomi.my.id/)** — a public demo of the API in action:
 
-- Browse all 37 platforms — no login required
+- Browse all 40 platforms — no login required
 - **Episodes 1–10 free** to watch (later episodes intentionally locked)
 - Powered end-to-end by API v2
 
